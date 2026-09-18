@@ -27,10 +27,8 @@ test.describe('Desktop Mobile Apps settings', () => {
 
   test('opens Mobile Apps settings and shows server links when available', async ({
     page,
-    browserName,
   }) => {
     test.setTimeout(T(120000))
-    test.skip(browserName !== 'chromium', 'Chrome-only new P3 spec')
 
     await gotoLoggedIn(page)
     await openSettings(page)
